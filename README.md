@@ -1,18 +1,18 @@
-# Unisex Website Boutique
+# Unisex Boutique Website 👕👗
 
-A responsive static website built with HTML, CSS, and JavaScript.
+A responsive boutique website showcasing fashion items for both men and women, built with HTML, CSS, and JavaScript.
 
-Live Demo
-AWS S3 Static Website Hosting:  
-http://samuel-static-site-2026.s3-website-us-east-1.amazonaws.com
+## Features
+- Responsive design for mobile, tablet, and desktop
+- Modern and clean UI
+- Interactive elements with JavaScript
 
-Technologies Used
-- HTML5
-- CSS3
-- JavaScript
-- AWS S3 (Static Website Hosting)
+## Tech Stack
+- HTML5 | CSS3 | JavaScript (ES6)
 
-☁️ Cloud Implementation
-- Configured Amazon S3 bucket for static website hosting
-- Enabled public access with secure bucket policies
-- Managed deployment and troubleshooting of 404/path issues
+## How to Use
+1. Clone the repo:
+   ```bash
+   git clone https://github.com/samdolvic/unisex-boutique-website.git
+
+2. Open index.html in a browser.
